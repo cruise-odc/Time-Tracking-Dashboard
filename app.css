@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(226, 43%, 10%);
+    color: white;
+    margin: 150px;
+    margin-left: 200px;
+}
+
+.grid-container {
+    font-size: 40px;
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px 200px;
+    row-gap: 30px;
+    column-gap: 30px;
+}
+
+header {
+    padding-right: 10px;
+    padding-top: 20px;  
+    padding-left: 20px;  
+}
+
+.head-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: medium;
+    padding-top: 20px;
+}
+
+.head-image {
+    padding-top: 24px;
+    padding-left: 20px;
+}
+.grid-item-1 {
+    background-color: rgb(117, 54, 211);
+    border-radius: 20px;
+    padding-left: 20px;
+}
+
+.grid-item-2 {
+    background-color: hsl(235, 46%, 20%);
+    background-image: url(images/icon-work.svg);
+}
+
+.grid-text-2 {
+    display: grid;
+    /* padding-right: 100px; */
+    justify-self: center;
+}
+
+.container2 {
+    height: 180px;
+    width: 290px;
+    background-color: hsl(235, 46%, 20%);
+    display: grid;
+    border-radius: 10px;
+}
+.grid-item-3 {
+    background-color: hsl(235, 46%, 20%);
+}
+
+.grid-item-4 {
+    background-color: hsl(235, 46%, 20%);
+}
+
+.grid-item-5 {
+    background-color: hsl(235, 46%, 20%);
+}
+
+.grid-item-6 {
+    background-color: hsl(235, 46%, 20%);
+}
+
+.grid-item-7 {
+    background-color: hsl(235, 46%, 20%);
+}
+
+.avatar {
+    width: 70px;
+    height:70px;
+    padding-top: 10px;
+
+}
+
+p {
+    font-size: 13px;
+    padding-top: 20px;
+    color: hsl(235, 45%, 61%);
+}
+
+h2 {
+    font-size: 28px;
+    font-family: 'rubik';
+    font-weight: 100;
+    font-style: normal;
+}
